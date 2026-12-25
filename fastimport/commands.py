@@ -388,7 +388,7 @@ class CommitCommand(ImportCommand):
         # file_iter may be a callable or an iterator
         if callable(self.file_iter):
             return cast(Iterator["FileCommand"], self.file_iter())
-        return iter(self.file_iter)
+        return cast(Iterator["FileCommand"], iter(self.file_iter))
 
 
 class FeatureCommand(ImportCommand):

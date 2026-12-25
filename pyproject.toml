@@ -11,7 +11,6 @@ license = {text = "GNU GPL v2 or later"}
 classifiers = [
     "Development Status :: 4 - Beta",
     "License :: OSI Approved :: GNU General Public License v2 or later (GPLv2+)",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
@@ -22,7 +21,7 @@ classifiers = [
     "Topic :: Software Development :: Version Control",
 ]
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dynamic = ["version"]
 dependencies = []
 
@@ -50,6 +49,9 @@ version = {attr = "fastimport.__version__"}
 
 [tool.distutils.bdist_wheel]
 universal = 1
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
 
 [tool.mypy]
 packages = ["fastimport"]
